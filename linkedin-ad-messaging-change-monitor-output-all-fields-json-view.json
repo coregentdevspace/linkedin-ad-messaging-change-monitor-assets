@@ -1,0 +1,1394 @@
+[
+  {
+    "recordType": "ad",
+    "provider": "harvestapi",
+    "adId": "1639361953",
+    "identity": "provider_ad_id",
+    "adLibraryUrl": "https://www.linkedin.com/ad-library/detail/1639361953",
+    "advertiserNameObserved": "HubSpot",
+    "advertiserUrlObserved": "https://www.linkedin.com/company/68529?trk=ad_library_about_ad_advertiser",
+    "advertiserIdentityVerified": false,
+    "advertiserMatchesQuery": true,
+    "payerNameObserved": "HubSpot, Inc.",
+    "countryFilter": [
+      "US"
+    ],
+    "dateFilter": {
+      "dateOption": "custom-date-range",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30"
+    },
+    "collectedAt": "2026-12-01T01:45:47.220Z",
+    "textObserved": "See Campaign Agent, Content Agent, and Nurture Agent run a real campaign live in Marketing Studio.",
+    "headlineObserved": "Meet your AI teammates",
+    "descriptionObserved": "See Campaign Agent, Content Agent, and Nurture Agent run a real campaign live in Marketing Studio.",
+    "ctaObserved": "Register",
+    "creativeFormatObserved": "Single Image Ad",
+    "landingPageUrlObserved": null,
+    "ranFromObserved": null,
+    "ranToObserved": null,
+    "variantsObserved": 1,
+    "detailState": "detail_verified",
+    "detailError": null,
+    "messageTags": [
+      "ai"
+    ],
+    "tagEvidence": [
+      {
+        "tag": "ai",
+        "text": "AI",
+        "field": "headline",
+        "start": 10,
+        "end": 12,
+        "ruleId": "ai:ai",
+        "confidence": "medium"
+      }
+    ],
+    "tagMethod": "phrase_match_v1",
+    "origins": [
+      {
+        "queryId": "adv-01",
+        "queryType": "advertiser",
+        "query": "HubSpot",
+        "page": 1,
+        "position": 1
+      }
+    ],
+    "snapshotChange": "still_observed",
+    "firstObservedAt": "2026-12-01T01:45:05.538Z",
+    "cardFingerprint": "9a5bdf963c7f58339e21",
+    "contentFingerprint": "ea9e52c557797a7542fd",
+    "fieldCompleteness": {
+      "text": true,
+      "cta": true,
+      "landingPage": false,
+      "payer": true,
+      "dates": false,
+      "detail": true
+    }
+  },
+  {
+    "recordType": "ad",
+    "provider": "harvestapi",
+    "adId": "1698138226",
+    "identity": "provider_ad_id",
+    "adLibraryUrl": "https://www.linkedin.com/ad-library/detail/1698138226",
+    "advertiserNameObserved": "Salesforce",
+    "advertiserUrlObserved": "https://www.linkedin.com/company/3185?trk=ad_library_about_ad_advertiser",
+    "advertiserIdentityVerified": false,
+    "advertiserMatchesQuery": true,
+    "payerNameObserved": "Iprospect.com Inc.",
+    "countryFilter": [
+      "US"
+    ],
+    "dateFilter": {
+      "dateOption": "custom-date-range",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30"
+    },
+    "collectedAt": "2026-12-01T01:45:49.297Z",
+    "textObserved": "Are you designing content and websites that are agent-first? If not, you're behind.\nWe know the buyer journey has fundamentally shifted. 85% of B2B marketing leaders say LLM optimization is priority. Nearly half say they lack clear metrics to know whether it’s working.\nWe need to know whether AI systems surface our brand, how they position us against alternatives, what are they saying about competitors, and what sources shape their answers. Traditional SEO measurement doesn't tell us any of that.\nThis is where tools like Contentful Palmata come in.\nAEO doesn’t replace SEO. It adds another visibility and optimization challenge. Keep creating useful content for people of course, but make your expertise clear and easy for agents and AI to find and interpret - and then understand how that's progressing.\nCheck out Erin Oles interview below:\nhttps://lnkd.in/gRu9iWCX.",
+    "headlineObserved": null,
+    "descriptionObserved": "Are you designing content and websites that are agent-first? If not, you're behind.\nWe know the buyer journey has fundamentally shifted. 85% of B2B marketing leaders say LLM optimization is priority. Nearly half say they lack clear metrics to know whether it’s working.\nWe need to know whether AI systems surface our brand, how they position us against alternatives, what are they saying about competitors, and what sources shape their answers. Traditional SEO measurement doesn't tell us any of that.\nThis is where tools like Contentful Palmata come in.\nAEO doesn’t replace SEO. It adds another visibility and optimization challenge. Keep creating useful content for people of course, but make your expertise clear and easy for agents and AI to find and interpret - and then understand how that's progressing.\nCheck out Erin Oles interview below:\nhttps://lnkd.in/gRu9iWCX.",
+    "ctaObserved": null,
+    "creativeFormatObserved": "Video Ad",
+    "landingPageUrlObserved": null,
+    "ranFromObserved": null,
+    "ranToObserved": null,
+    "variantsObserved": 1,
+    "detailState": "detail_verified",
+    "detailError": null,
+    "messageTags": [
+      "ai"
+    ],
+    "tagEvidence": [
+      {
+        "tag": "ai",
+        "text": "AI",
+        "field": "description",
+        "start": 294,
+        "end": 296,
+        "ruleId": "ai:ai",
+        "confidence": "medium"
+      }
+    ],
+    "tagMethod": "phrase_match_v1",
+    "origins": [
+      {
+        "queryId": "adv-02",
+        "queryType": "advertiser",
+        "query": "Salesforce",
+        "page": 1,
+        "position": 1
+      }
+    ],
+    "snapshotChange": "still_observed",
+    "firstObservedAt": "2026-12-01T01:45:07.092Z",
+    "cardFingerprint": "840cfef3a0db5595e17b",
+    "contentFingerprint": "a29fb5a6c4b735d46857",
+    "fieldCompleteness": {
+      "text": true,
+      "cta": false,
+      "landingPage": false,
+      "payer": true,
+      "dates": false,
+      "detail": true
+    }
+  },
+  {
+    "recordType": "ad",
+    "provider": "harvestapi",
+    "adId": "1644056414",
+    "identity": "provider_ad_id",
+    "adLibraryUrl": "https://www.linkedin.com/ad-library/detail/1644056414",
+    "advertiserNameObserved": "HubSpot",
+    "advertiserUrlObserved": "https://www.linkedin.com/company/68529?trk=ad_library_about_ad_advertiser",
+    "advertiserIdentityVerified": false,
+    "advertiserMatchesQuery": true,
+    "payerNameObserved": "HubSpot, Inc.",
+    "countryFilter": [
+      "US"
+    ],
+    "dateFilter": {
+      "dateOption": "custom-date-range",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30"
+    },
+    "collectedAt": "2026-12-01T01:45:47.220Z",
+    "textObserved": "Marketo needs add-ons and a separate CRM to do what Marketing Studio does in one place. Run fewer tools and more campaigns that convert.",
+    "headlineObserved": "Know what works, and do more of it",
+    "descriptionObserved": "Marketo needs add-ons and a separate CRM to do what Marketing Studio does in one place. Run fewer tools and more campaigns that convert.",
+    "ctaObserved": "Request Demo",
+    "creativeFormatObserved": "Single Image Ad",
+    "landingPageUrlObserved": null,
+    "ranFromObserved": null,
+    "ranToObserved": null,
+    "variantsObserved": 1,
+    "detailState": "detail_verified",
+    "detailError": null,
+    "messageTags": [
+      "demo"
+    ],
+    "tagEvidence": [
+      {
+        "tag": "demo",
+        "text": "Demo",
+        "field": "cta",
+        "start": 8,
+        "end": 12,
+        "ruleId": "demo:demo",
+        "confidence": "medium"
+      }
+    ],
+    "tagMethod": "phrase_match_v1",
+    "origins": [
+      {
+        "queryId": "adv-01",
+        "queryType": "advertiser",
+        "query": "HubSpot",
+        "page": 1,
+        "position": 2
+      }
+    ],
+    "snapshotChange": "still_observed",
+    "firstObservedAt": "2026-12-01T01:45:05.538Z",
+    "cardFingerprint": "c21ad05a717906e68108",
+    "contentFingerprint": "161f4abf39101b0d0edd",
+    "fieldCompleteness": {
+      "text": true,
+      "cta": true,
+      "landingPage": false,
+      "payer": true,
+      "dates": false,
+      "detail": true
+    }
+  },
+  {
+    "recordType": "ad",
+    "provider": "harvestapi",
+    "adId": "1703979186",
+    "identity": "provider_ad_id",
+    "adLibraryUrl": "https://www.linkedin.com/ad-library/detail/1703979186",
+    "advertiserNameObserved": "Salesforce",
+    "advertiserUrlObserved": "https://www.linkedin.com/company/3185?trk=ad_library_about_ad_advertiser",
+    "advertiserIdentityVerified": false,
+    "advertiserMatchesQuery": true,
+    "payerNameObserved": "Iprospect.com Inc.",
+    "countryFilter": [
+      "US"
+    ],
+    "dateFilter": {
+      "dateOption": "custom-date-range",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30"
+    },
+    "collectedAt": "2026-12-01T01:45:49.297Z",
+    "textObserved": "Welcome Piper for Sales! The world of sales is transforming. 🚀\nMore than 1 billion B2B sales calls happen virtually every year.\nNow Piper, your sales agent from Qualified (Acquired by Salesforce), joins every single one — not just taking notes, but answering questions, presenting, demoing, and moving the deal forward in real time.\nThis is the next era of agentic selling. ❤️🤖 See it action:",
+    "headlineObserved": null,
+    "descriptionObserved": "Welcome Piper for Sales! The world of sales is transforming. 🚀\nMore than 1 billion B2B sales calls happen virtually every year.\nNow Piper, your sales agent from Qualified (Acquired by Salesforce), joins every single one — not just taking notes, but answering questions, presenting, demoing, and moving the deal forward in real time.\nThis is the next era of agentic selling. ❤️🤖 See it action:",
+    "ctaObserved": null,
+    "creativeFormatObserved": "Video Ad",
+    "landingPageUrlObserved": null,
+    "ranFromObserved": null,
+    "ranToObserved": null,
+    "variantsObserved": 1,
+    "detailState": "detail_verified",
+    "detailError": null,
+    "messageTags": [
+      "ai"
+    ],
+    "tagEvidence": [
+      {
+        "tag": "ai",
+        "text": "agentic",
+        "field": "description",
+        "start": 358,
+        "end": 365,
+        "ruleId": "ai:agentic",
+        "confidence": "medium"
+      }
+    ],
+    "tagMethod": "phrase_match_v1",
+    "origins": [
+      {
+        "queryId": "adv-02",
+        "queryType": "advertiser",
+        "query": "Salesforce",
+        "page": 1,
+        "position": 2
+      }
+    ],
+    "snapshotChange": "still_observed",
+    "firstObservedAt": "2026-12-01T01:45:07.092Z",
+    "cardFingerprint": "c6a0fd0b76d01b4065f4",
+    "contentFingerprint": "12d425a8f8c34232c2ee",
+    "fieldCompleteness": {
+      "text": true,
+      "cta": false,
+      "landingPage": false,
+      "payer": true,
+      "dates": false,
+      "detail": true
+    }
+  },
+  {
+    "recordType": "ad",
+    "provider": "harvestapi",
+    "adId": "1690910426",
+    "identity": "provider_ad_id",
+    "adLibraryUrl": "https://www.linkedin.com/ad-library/detail/1690910426",
+    "advertiserNameObserved": "HubSpot",
+    "advertiserUrlObserved": "https://www.linkedin.com/company/68529?trk=ad_library_about_ad_advertiser",
+    "advertiserIdentityVerified": false,
+    "advertiserMatchesQuery": true,
+    "payerNameObserved": "HubSpot, Inc.",
+    "countryFilter": [
+      "US"
+    ],
+    "dateFilter": {
+      "dateOption": "custom-date-range",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30"
+    },
+    "collectedAt": "2026-12-01T01:45:47.220Z",
+    "textObserved": "Ideas shouldn’t die in a planning doc. Marketing Studio turns yours into campaigns that perform.",
+    "headlineObserved": "A week of planning, in minutes.",
+    "descriptionObserved": "Ideas shouldn’t die in a planning doc. Marketing Studio turns yours into campaigns that perform.",
+    "ctaObserved": "Request Demo",
+    "creativeFormatObserved": "Single Image Ad",
+    "landingPageUrlObserved": null,
+    "ranFromObserved": null,
+    "ranToObserved": null,
+    "variantsObserved": 1,
+    "detailState": "detail_verified",
+    "detailError": null,
+    "messageTags": [
+      "demo"
+    ],
+    "tagEvidence": [
+      {
+        "tag": "demo",
+        "text": "Demo",
+        "field": "cta",
+        "start": 8,
+        "end": 12,
+        "ruleId": "demo:demo",
+        "confidence": "medium"
+      }
+    ],
+    "tagMethod": "phrase_match_v1",
+    "origins": [
+      {
+        "queryId": "adv-01",
+        "queryType": "advertiser",
+        "query": "HubSpot",
+        "page": 1,
+        "position": 3
+      }
+    ],
+    "snapshotChange": "still_observed",
+    "firstObservedAt": "2026-12-01T01:45:05.538Z",
+    "cardFingerprint": "5cd245a47bdd2af66454",
+    "contentFingerprint": "fa98d203f1e57cb642ea",
+    "fieldCompleteness": {
+      "text": true,
+      "cta": true,
+      "landingPage": false,
+      "payer": true,
+      "dates": false,
+      "detail": true
+    }
+  },
+  {
+    "recordType": "ad",
+    "provider": "harvestapi",
+    "adId": "1635103293",
+    "identity": "provider_ad_id",
+    "adLibraryUrl": "https://www.linkedin.com/ad-library/detail/1635103293",
+    "advertiserNameObserved": "Salesforce",
+    "advertiserUrlObserved": "https://www.linkedin.com/company/3185?trk=ad_library_about_ad_advertiser",
+    "advertiserIdentityVerified": false,
+    "advertiserMatchesQuery": true,
+    "payerNameObserved": "GLM Strategies L.L.C.",
+    "countryFilter": [
+      "US"
+    ],
+    "dateFilter": {
+      "dateOption": "custom-date-range",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30"
+    },
+    "collectedAt": "2026-12-01T01:45:49.297Z",
+    "textObserved": "Agentforce is live in 100+ PepsiCo contact centers. See how partners turn AI opportunity into results.",
+    "headlineObserved": "The Ecosystem Advantage: Turn AI Opportunity Into Results",
+    "descriptionObserved": "Agentforce is live in 100+ PepsiCo contact centers. See how partners turn AI opportunity into results.",
+    "ctaObserved": "Learn more",
+    "creativeFormatObserved": "Single Image Ad",
+    "landingPageUrlObserved": null,
+    "ranFromObserved": null,
+    "ranToObserved": null,
+    "variantsObserved": 1,
+    "detailState": "detail_verified",
+    "detailError": null,
+    "messageTags": [
+      "ai"
+    ],
+    "tagEvidence": [
+      {
+        "tag": "ai",
+        "text": "AI",
+        "field": "headline",
+        "start": 30,
+        "end": 32,
+        "ruleId": "ai:ai",
+        "confidence": "medium"
+      }
+    ],
+    "tagMethod": "phrase_match_v1",
+    "origins": [
+      {
+        "queryId": "adv-02",
+        "queryType": "advertiser",
+        "query": "Salesforce",
+        "page": 1,
+        "position": 3
+      }
+    ],
+    "snapshotChange": "still_observed",
+    "firstObservedAt": "2026-12-01T01:45:07.092Z",
+    "cardFingerprint": "de1dfe5825c9f295e8a0",
+    "contentFingerprint": "c7d7c18113d300ba13fe",
+    "fieldCompleteness": {
+      "text": true,
+      "cta": true,
+      "landingPage": false,
+      "payer": true,
+      "dates": false,
+      "detail": true
+    }
+  },
+  {
+    "recordType": "ad",
+    "provider": "harvestapi",
+    "adId": "1639440323",
+    "identity": "provider_ad_id",
+    "adLibraryUrl": "https://www.linkedin.com/ad-library/detail/1639440323",
+    "advertiserNameObserved": "HubSpot",
+    "advertiserUrlObserved": "https://www.linkedin.com/company/68529?trk=ad_library_about_ad_advertiser",
+    "advertiserIdentityVerified": false,
+    "advertiserMatchesQuery": true,
+    "payerNameObserved": "HubSpot, Inc.",
+    "countryFilter": [
+      "US"
+    ],
+    "dateFilter": {
+      "dateOption": "custom-date-range",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30"
+    },
+    "collectedAt": "2026-12-01T01:45:47.220Z",
+    "textObserved": "Marketers, register now for a live look at Marketing Studio and your new AI teammates. Seats are limited.",
+    "headlineObserved": "Save your seat now",
+    "descriptionObserved": "Marketers, register now for a live look at Marketing Studio and your new AI teammates. Seats are limited.",
+    "ctaObserved": "Register",
+    "creativeFormatObserved": "Single Image Ad",
+    "landingPageUrlObserved": null,
+    "ranFromObserved": null,
+    "ranToObserved": null,
+    "variantsObserved": 1,
+    "detailState": "detail_verified",
+    "detailError": null,
+    "messageTags": [
+      "webinar",
+      "ai"
+    ],
+    "tagEvidence": [
+      {
+        "tag": "webinar",
+        "text": "Save your seat",
+        "field": "headline",
+        "start": 0,
+        "end": 14,
+        "ruleId": "webinar:save your seat",
+        "confidence": "high"
+      },
+      {
+        "tag": "ai",
+        "text": "AI",
+        "field": "description",
+        "start": 73,
+        "end": 75,
+        "ruleId": "ai:ai",
+        "confidence": "medium"
+      }
+    ],
+    "tagMethod": "phrase_match_v1",
+    "origins": [
+      {
+        "queryId": "adv-01",
+        "queryType": "advertiser",
+        "query": "HubSpot",
+        "page": 1,
+        "position": 4
+      }
+    ],
+    "snapshotChange": "still_observed",
+    "firstObservedAt": "2026-12-01T01:45:05.538Z",
+    "cardFingerprint": "6f8f10da113c4168006f",
+    "contentFingerprint": "05ea50b36627eaed0d2c",
+    "fieldCompleteness": {
+      "text": true,
+      "cta": true,
+      "landingPage": false,
+      "payer": true,
+      "dates": false,
+      "detail": true
+    }
+  },
+  {
+    "recordType": "ad",
+    "provider": "harvestapi",
+    "adId": "1699620676",
+    "identity": "provider_ad_id",
+    "adLibraryUrl": "https://www.linkedin.com/ad-library/detail/1699620676",
+    "advertiserNameObserved": "Salesforce",
+    "advertiserUrlObserved": "https://www.linkedin.com/company/3185?trk=ad_library_about_ad_advertiser",
+    "advertiserIdentityVerified": false,
+    "advertiserMatchesQuery": true,
+    "payerNameObserved": "Salesforce, Inc.",
+    "countryFilter": [
+      "US"
+    ],
+    "dateFilter": {
+      "dateOption": "custom-date-range",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30"
+    },
+    "collectedAt": "2026-12-01T01:45:49.297Z",
+    "textObserved": "Bridget is here. She’s generally available in Salesforce's Regrello today.\nRegrello already orchestrates complex work across teams and systems. Onboarding suppliers. Creating vendors. Entering forecasts. Hundreds of back and mid-office processes.\nBut each one hits the same last mile: getting the result into a core system like SAP or Oracle. Integration projects are slow and expensive. So people carry the data across by hand. They log in and key it in.\nBridget is the specialist AI agent that bridges your processes to your core systems, effectively making them “headless.” Nobody has to log in anymore. People tell her what they need in a conversation, and she does the work in the system. No code. No IT backlog. Business owners stay in control of their processes.\nCustomers are already seeing tremendous value from Bridget:\n• Freeport-McMoRan cut supplier onboarding from weeks to days.\n• Microchip Technology is automating vendor creation in its ERP.\n• Salesforce's Finance team is automating forecast entries.\nI'm super proud of the amazing team! Watch Bridget in action below and read the announcement: https://lnkd.in/gFnXfsgT\n#Regrello #Salesforce #AI #EnterpriseOperations",
+    "headlineObserved": null,
+    "descriptionObserved": "Bridget is here. She’s generally available in Salesforce's Regrello today.\nRegrello already orchestrates complex work across teams and systems. Onboarding suppliers. Creating vendors. Entering forecasts. Hundreds of back and mid-office processes.\nBut each one hits the same last mile: getting the result into a core system like SAP or Oracle. Integration projects are slow and expensive. So people carry the data across by hand. They log in and key it in.\nBridget is the specialist AI agent that bridges your processes to your core systems, effectively making them “headless.” Nobody has to log in anymore. People tell her what they need in a conversation, and she does the work in the system. No code. No IT backlog. Business owners stay in control of their processes.\nCustomers are already seeing tremendous value from Bridget:\n• Freeport-McMoRan cut supplier onboarding from weeks to days.\n• Microchip Technology is automating vendor creation in its ERP.\n• Salesforce's Finance team is automating forecast entries.\nI'm super proud of the amazing team! Watch Bridget in action below and read the announcement: https://lnkd.in/gFnXfsgT\n#Regrello #Salesforce #AI #EnterpriseOperations",
+    "ctaObserved": null,
+    "creativeFormatObserved": "Video Ad",
+    "landingPageUrlObserved": null,
+    "ranFromObserved": null,
+    "ranToObserved": null,
+    "variantsObserved": 1,
+    "detailState": "detail_verified",
+    "detailError": null,
+    "messageTags": [
+      "integrations",
+      "ai"
+    ],
+    "tagEvidence": [
+      {
+        "tag": "integrations",
+        "text": "Integration",
+        "field": "description",
+        "start": 343,
+        "end": 354,
+        "ruleId": "integrations:integration",
+        "confidence": "medium"
+      },
+      {
+        "tag": "ai",
+        "text": "AI",
+        "field": "description",
+        "start": 482,
+        "end": 484,
+        "ruleId": "ai:ai",
+        "confidence": "medium"
+      }
+    ],
+    "tagMethod": "phrase_match_v1",
+    "origins": [
+      {
+        "queryId": "adv-02",
+        "queryType": "advertiser",
+        "query": "Salesforce",
+        "page": 1,
+        "position": 4
+      }
+    ],
+    "snapshotChange": "still_observed",
+    "firstObservedAt": "2026-12-01T01:45:07.092Z",
+    "cardFingerprint": "b554317c822ec5e2638f",
+    "contentFingerprint": "45a9043b677478c8af5e",
+    "fieldCompleteness": {
+      "text": true,
+      "cta": false,
+      "landingPage": false,
+      "payer": true,
+      "dates": false,
+      "detail": true
+    }
+  },
+  {
+    "recordType": "ad",
+    "provider": "harvestapi",
+    "adId": "1690824566",
+    "identity": "provider_ad_id",
+    "adLibraryUrl": "https://www.linkedin.com/ad-library/detail/1690824566",
+    "advertiserNameObserved": "HubSpot",
+    "advertiserUrlObserved": null,
+    "advertiserIdentityVerified": false,
+    "advertiserMatchesQuery": true,
+    "payerNameObserved": null,
+    "countryFilter": [
+      "US"
+    ],
+    "dateFilter": {
+      "dateOption": "custom-date-range",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30"
+    },
+    "collectedAt": "2026-12-01T01:45:47.220Z",
+    "textObserved": "Ideas shouldn’t die in a planning doc. Marketing Studio turns yours into campaigns that perform.",
+    "headlineObserved": "A week of planning, in minutes.",
+    "descriptionObserved": "Ideas shouldn’t die in a planning doc. Marketing Studio turns yours into campaigns that perform.",
+    "ctaObserved": null,
+    "creativeFormatObserved": "SPONSORED_VIDEO",
+    "landingPageUrlObserved": null,
+    "ranFromObserved": null,
+    "ranToObserved": null,
+    "variantsObserved": null,
+    "detailState": "card_only",
+    "detailError": null,
+    "messageTags": [],
+    "tagEvidence": [],
+    "tagMethod": "phrase_match_v1",
+    "origins": [
+      {
+        "queryId": "adv-01",
+        "queryType": "advertiser",
+        "query": "HubSpot",
+        "page": 1,
+        "position": 5
+      }
+    ],
+    "snapshotChange": "still_observed",
+    "firstObservedAt": "2026-12-01T01:45:05.538Z",
+    "cardFingerprint": "5cd245a47bdd2af66454",
+    "contentFingerprint": null,
+    "fieldCompleteness": {
+      "text": true,
+      "cta": false,
+      "landingPage": false,
+      "payer": false,
+      "dates": false,
+      "detail": false
+    }
+  },
+  {
+    "recordType": "ad",
+    "provider": "harvestapi",
+    "adId": "1635025583",
+    "identity": "provider_ad_id",
+    "adLibraryUrl": "https://www.linkedin.com/ad-library/detail/1635025583",
+    "advertiserNameObserved": "Salesforce Partners",
+    "advertiserUrlObserved": null,
+    "advertiserIdentityVerified": false,
+    "advertiserMatchesQuery": true,
+    "payerNameObserved": null,
+    "countryFilter": [
+      "US"
+    ],
+    "dateFilter": {
+      "dateOption": "custom-date-range",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30"
+    },
+    "collectedAt": "2026-12-01T01:45:49.297Z",
+    "textObserved": "The budgets were approved. The pilots ran. The agents are live. And the business still looks a lot like it did before.\n…",
+    "headlineObserved": "The ecosystem advantage: Turning AI opportunity into business results | Fortune",
+    "descriptionObserved": "The budgets were approved. The pilots ran. The agents are live. And the business still looks a lot like it did before.\n…",
+    "ctaObserved": null,
+    "creativeFormatObserved": "SPONSORED_STATUS_UPDATE",
+    "landingPageUrlObserved": null,
+    "ranFromObserved": null,
+    "ranToObserved": null,
+    "variantsObserved": null,
+    "detailState": "card_only",
+    "detailError": null,
+    "messageTags": [
+      "ai"
+    ],
+    "tagEvidence": [
+      {
+        "tag": "ai",
+        "text": "AI",
+        "field": "headline",
+        "start": 33,
+        "end": 35,
+        "ruleId": "ai:ai",
+        "confidence": "medium"
+      }
+    ],
+    "tagMethod": "phrase_match_v1",
+    "origins": [
+      {
+        "queryId": "adv-02",
+        "queryType": "advertiser",
+        "query": "Salesforce",
+        "page": 1,
+        "position": 5
+      }
+    ],
+    "snapshotChange": "still_observed",
+    "firstObservedAt": "2026-12-01T01:45:07.092Z",
+    "cardFingerprint": "cbcfeb942fe0963b1059",
+    "contentFingerprint": null,
+    "fieldCompleteness": {
+      "text": true,
+      "cta": false,
+      "landingPage": false,
+      "payer": false,
+      "dates": false,
+      "detail": false
+    }
+  },
+  {
+    "recordType": "ad",
+    "provider": "harvestapi",
+    "adId": "1690882636",
+    "identity": "provider_ad_id",
+    "adLibraryUrl": "https://www.linkedin.com/ad-library/detail/1690882636",
+    "advertiserNameObserved": "HubSpot",
+    "advertiserUrlObserved": null,
+    "advertiserIdentityVerified": false,
+    "advertiserMatchesQuery": true,
+    "payerNameObserved": null,
+    "countryFilter": [
+      "US"
+    ],
+    "dateFilter": {
+      "dateOption": "custom-date-range",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30"
+    },
+    "collectedAt": "2026-12-01T01:45:47.220Z",
+    "textObserved": "Know which campaigns convert, then make more of them — all from inside Marketing Studio.",
+    "headlineObserved": "Run all your marketing in one place.",
+    "descriptionObserved": "Know which campaigns convert, then make more of them — all from inside Marketing Studio.",
+    "ctaObserved": null,
+    "creativeFormatObserved": "SPONSORED_STATUS_UPDATE",
+    "landingPageUrlObserved": null,
+    "ranFromObserved": null,
+    "ranToObserved": null,
+    "variantsObserved": null,
+    "detailState": "card_only",
+    "detailError": null,
+    "messageTags": [],
+    "tagEvidence": [],
+    "tagMethod": "phrase_match_v1",
+    "origins": [
+      {
+        "queryId": "adv-01",
+        "queryType": "advertiser",
+        "query": "HubSpot",
+        "page": 1,
+        "position": 6
+      }
+    ],
+    "snapshotChange": "still_observed",
+    "firstObservedAt": "2026-12-01T01:45:05.538Z",
+    "cardFingerprint": "7d639a46c518b329aa1f",
+    "contentFingerprint": null,
+    "fieldCompleteness": {
+      "text": true,
+      "cta": false,
+      "landingPage": false,
+      "payer": false,
+      "dates": false,
+      "detail": false
+    }
+  },
+  {
+    "recordType": "ad",
+    "provider": "harvestapi",
+    "adId": "1645968223",
+    "identity": "provider_ad_id",
+    "adLibraryUrl": "https://www.linkedin.com/ad-library/detail/1645968223",
+    "advertiserNameObserved": "Salesforce Ben",
+    "advertiserUrlObserved": null,
+    "advertiserIdentityVerified": false,
+    "advertiserMatchesQuery": true,
+    "payerNameObserved": null,
+    "countryFilter": [
+      "US"
+    ],
+    "dateFilter": {
+      "dateOption": "custom-date-range",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30"
+    },
+    "collectedAt": "2026-12-01T01:45:49.297Z",
+    "textObserved": "Is your ServiceNow strategy ready for 2027?\nExplore the key challenges shaping AI ROI, governance, delivery, and platfo…",
+    "headlineObserved": "Download Now",
+    "descriptionObserved": "Is your ServiceNow strategy ready for 2027?\nExplore the key challenges shaping AI ROI, governance, delivery, and platfo…",
+    "ctaObserved": null,
+    "creativeFormatObserved": "SPONSORED_STATUS_UPDATE",
+    "landingPageUrlObserved": null,
+    "ranFromObserved": null,
+    "ranToObserved": null,
+    "variantsObserved": null,
+    "detailState": "card_only",
+    "detailError": null,
+    "messageTags": [
+      "download",
+      "ai"
+    ],
+    "tagEvidence": [
+      {
+        "tag": "download",
+        "text": "Download",
+        "field": "headline",
+        "start": 0,
+        "end": 8,
+        "ruleId": "download:download",
+        "confidence": "medium"
+      },
+      {
+        "tag": "ai",
+        "text": "AI",
+        "field": "description",
+        "start": 79,
+        "end": 81,
+        "ruleId": "ai:ai",
+        "confidence": "medium"
+      }
+    ],
+    "tagMethod": "phrase_match_v1",
+    "origins": [
+      {
+        "queryId": "adv-02",
+        "queryType": "advertiser",
+        "query": "Salesforce",
+        "page": 1,
+        "position": 6
+      }
+    ],
+    "snapshotChange": "still_observed",
+    "firstObservedAt": "2026-12-01T01:45:07.092Z",
+    "cardFingerprint": "a2f9e4320362373bf7cb",
+    "contentFingerprint": null,
+    "fieldCompleteness": {
+      "text": true,
+      "cta": false,
+      "landingPage": false,
+      "payer": false,
+      "dates": false,
+      "detail": false
+    }
+  },
+  {
+    "recordType": "ad",
+    "provider": "harvestapi",
+    "adId": "1634787013",
+    "identity": "provider_ad_id",
+    "adLibraryUrl": "https://www.linkedin.com/ad-library/detail/1634787013",
+    "advertiserNameObserved": null,
+    "advertiserUrlObserved": null,
+    "advertiserIdentityVerified": false,
+    "advertiserMatchesQuery": null,
+    "payerNameObserved": null,
+    "countryFilter": [
+      "US"
+    ],
+    "dateFilter": {
+      "dateOption": "custom-date-range",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30"
+    },
+    "collectedAt": "2026-12-01T01:45:47.220Z",
+    "textObserved": "HubSpot is headless, and I wrote about how we plan to price it.\nOur plan is for every HubSpot seat to include enough he…",
+    "headlineObserved": null,
+    "descriptionObserved": "HubSpot is headless, and I wrote about how we plan to price it.\nOur plan is for every HubSpot seat to include enough he…",
+    "ctaObserved": null,
+    "creativeFormatObserved": "SPONSORED_VIDEO",
+    "landingPageUrlObserved": null,
+    "ranFromObserved": null,
+    "ranToObserved": null,
+    "variantsObserved": null,
+    "detailState": "card_only",
+    "detailError": null,
+    "messageTags": [],
+    "tagEvidence": [],
+    "tagMethod": "phrase_match_v1",
+    "origins": [
+      {
+        "queryId": "adv-01",
+        "queryType": "advertiser",
+        "query": "HubSpot",
+        "page": 1,
+        "position": 7
+      }
+    ],
+    "snapshotChange": "still_observed",
+    "firstObservedAt": "2026-12-01T01:45:05.538Z",
+    "cardFingerprint": "85da07f99d4b9d750c9d",
+    "contentFingerprint": null,
+    "fieldCompleteness": {
+      "text": true,
+      "cta": false,
+      "landingPage": false,
+      "payer": false,
+      "dates": false,
+      "detail": false
+    }
+  },
+  {
+    "recordType": "ad",
+    "provider": "harvestapi",
+    "adId": "1645968233",
+    "identity": "provider_ad_id",
+    "adLibraryUrl": "https://www.linkedin.com/ad-library/detail/1645968233",
+    "advertiserNameObserved": "Salesforce Ben",
+    "advertiserUrlObserved": null,
+    "advertiserIdentityVerified": false,
+    "advertiserMatchesQuery": true,
+    "payerNameObserved": null,
+    "countryFilter": [
+      "US"
+    ],
+    "dateFilter": {
+      "dateOption": "custom-date-range",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30"
+    },
+    "collectedAt": "2026-12-01T01:45:49.297Z",
+    "textObserved": "Is your ServiceNow strategy ready for 2027?\nExplore the key challenges shaping AI ROI, governance, delivery, and platfo…",
+    "headlineObserved": "Download Now",
+    "descriptionObserved": "Is your ServiceNow strategy ready for 2027?\nExplore the key challenges shaping AI ROI, governance, delivery, and platfo…",
+    "ctaObserved": null,
+    "creativeFormatObserved": "SPONSORED_STATUS_UPDATE",
+    "landingPageUrlObserved": null,
+    "ranFromObserved": null,
+    "ranToObserved": null,
+    "variantsObserved": null,
+    "detailState": "card_only",
+    "detailError": null,
+    "messageTags": [
+      "download",
+      "ai"
+    ],
+    "tagEvidence": [
+      {
+        "tag": "download",
+        "text": "Download",
+        "field": "headline",
+        "start": 0,
+        "end": 8,
+        "ruleId": "download:download",
+        "confidence": "medium"
+      },
+      {
+        "tag": "ai",
+        "text": "AI",
+        "field": "description",
+        "start": 79,
+        "end": 81,
+        "ruleId": "ai:ai",
+        "confidence": "medium"
+      }
+    ],
+    "tagMethod": "phrase_match_v1",
+    "origins": [
+      {
+        "queryId": "adv-02",
+        "queryType": "advertiser",
+        "query": "Salesforce",
+        "page": 1,
+        "position": 7
+      }
+    ],
+    "snapshotChange": "still_observed",
+    "firstObservedAt": "2026-12-01T01:45:07.092Z",
+    "cardFingerprint": "a2f9e4320362373bf7cb",
+    "contentFingerprint": null,
+    "fieldCompleteness": {
+      "text": true,
+      "cta": false,
+      "landingPage": false,
+      "payer": false,
+      "dates": false,
+      "detail": false
+    }
+  },
+  {
+    "recordType": "ad",
+    "provider": "harvestapi",
+    "adId": "1702458946",
+    "identity": "provider_ad_id",
+    "adLibraryUrl": "https://www.linkedin.com/ad-library/detail/1702458946",
+    "advertiserNameObserved": "HubXpert - Accredited HubSpot Partner",
+    "advertiserUrlObserved": null,
+    "advertiserIdentityVerified": false,
+    "advertiserMatchesQuery": false,
+    "payerNameObserved": null,
+    "countryFilter": [
+      "US"
+    ],
+    "dateFilter": {
+      "dateOption": "custom-date-range",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30"
+    },
+    "collectedAt": "2026-12-01T01:45:47.220Z",
+    "textObserved": "If AI can build your website in 10 minutes, why should anyone hire a web development agency?\nIt's a fair question.\nWe'…",
+    "headlineObserved": "HubSpot Website Design Sale: Get Up to 50% OFF · Ends Nov 30!",
+    "descriptionObserved": "If AI can build your website in 10 minutes, why should anyone hire a web development agency?\nIt's a fair question.\nWe'…",
+    "ctaObserved": null,
+    "creativeFormatObserved": "SPONSORED_VIDEO",
+    "landingPageUrlObserved": null,
+    "ranFromObserved": null,
+    "ranToObserved": null,
+    "variantsObserved": null,
+    "detailState": "card_only",
+    "detailError": null,
+    "messageTags": [
+      "pricing",
+      "ai"
+    ],
+    "tagEvidence": [
+      {
+        "tag": "pricing",
+        "text": "% OFF",
+        "field": "headline",
+        "start": 41,
+        "end": 46,
+        "ruleId": "pricing:% off",
+        "confidence": "high"
+      },
+      {
+        "tag": "ai",
+        "text": "AI",
+        "field": "description",
+        "start": 3,
+        "end": 5,
+        "ruleId": "ai:ai",
+        "confidence": "medium"
+      }
+    ],
+    "tagMethod": "phrase_match_v1",
+    "origins": [
+      {
+        "queryId": "adv-01",
+        "queryType": "advertiser",
+        "query": "HubSpot",
+        "page": 1,
+        "position": 8
+      }
+    ],
+    "snapshotChange": "still_observed",
+    "firstObservedAt": "2026-12-01T01:45:05.538Z",
+    "cardFingerprint": "9c27a36e871383ef2491",
+    "contentFingerprint": null,
+    "fieldCompleteness": {
+      "text": true,
+      "cta": false,
+      "landingPage": false,
+      "payer": false,
+      "dates": false,
+      "detail": false
+    }
+  },
+  {
+    "recordType": "ad",
+    "provider": "harvestapi",
+    "adId": "1698194766",
+    "identity": "provider_ad_id",
+    "adLibraryUrl": "https://www.linkedin.com/ad-library/detail/1698194766",
+    "advertiserNameObserved": null,
+    "advertiserUrlObserved": null,
+    "advertiserIdentityVerified": false,
+    "advertiserMatchesQuery": null,
+    "payerNameObserved": null,
+    "countryFilter": [
+      "US"
+    ],
+    "dateFilter": {
+      "dateOption": "custom-date-range",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30"
+    },
+    "collectedAt": "2026-12-01T01:45:49.297Z",
+    "textObserved": "Buyers are doing more of their research before they ever reach us. AI answers, peers, communities, a clip someone shared…",
+    "headlineObserved": null,
+    "descriptionObserved": "Buyers are doing more of their research before they ever reach us. AI answers, peers, communities, a clip someone shared…",
+    "ctaObserved": null,
+    "creativeFormatObserved": "SPONSORED_VIDEO",
+    "landingPageUrlObserved": null,
+    "ranFromObserved": null,
+    "ranToObserved": null,
+    "variantsObserved": null,
+    "detailState": "card_only",
+    "detailError": null,
+    "messageTags": [
+      "ai"
+    ],
+    "tagEvidence": [
+      {
+        "tag": "ai",
+        "text": "AI",
+        "field": "description",
+        "start": 67,
+        "end": 69,
+        "ruleId": "ai:ai",
+        "confidence": "medium"
+      }
+    ],
+    "tagMethod": "phrase_match_v1",
+    "origins": [
+      {
+        "queryId": "adv-02",
+        "queryType": "advertiser",
+        "query": "Salesforce",
+        "page": 1,
+        "position": 8
+      }
+    ],
+    "snapshotChange": "still_observed",
+    "firstObservedAt": "2026-12-01T01:45:07.092Z",
+    "cardFingerprint": "f8b9400a092a67182bae",
+    "contentFingerprint": null,
+    "fieldCompleteness": {
+      "text": true,
+      "cta": false,
+      "landingPage": false,
+      "payer": false,
+      "dates": false,
+      "detail": false
+    }
+  },
+  {
+    "recordType": "ad",
+    "provider": "harvestapi",
+    "adId": "1703773996",
+    "identity": "provider_ad_id",
+    "adLibraryUrl": "https://www.linkedin.com/ad-library/detail/1703773996",
+    "advertiserNameObserved": "HubXpert - Accredited HubSpot Partner",
+    "advertiserUrlObserved": null,
+    "advertiserIdentityVerified": false,
+    "advertiserMatchesQuery": false,
+    "payerNameObserved": null,
+    "countryFilter": [
+      "US"
+    ],
+    "dateFilter": {
+      "dateOption": "custom-date-range",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30"
+    },
+    "collectedAt": "2026-12-01T01:45:47.220Z",
+    "textObserved": "If AI can build your website in 10 minutes, why should anyone hire a web development agency?\nIt's a fair question.\nWe'…",
+    "headlineObserved": "HubSpot Website Design Sale: Get Up to 50% OFF · Ends Nov 30!",
+    "descriptionObserved": "If AI can build your website in 10 minutes, why should anyone hire a web development agency?\nIt's a fair question.\nWe'…",
+    "ctaObserved": null,
+    "creativeFormatObserved": "SPONSORED_VIDEO",
+    "landingPageUrlObserved": null,
+    "ranFromObserved": null,
+    "ranToObserved": null,
+    "variantsObserved": null,
+    "detailState": "card_only",
+    "detailError": null,
+    "messageTags": [
+      "pricing",
+      "ai"
+    ],
+    "tagEvidence": [
+      {
+        "tag": "pricing",
+        "text": "% OFF",
+        "field": "headline",
+        "start": 41,
+        "end": 46,
+        "ruleId": "pricing:% off",
+        "confidence": "high"
+      },
+      {
+        "tag": "ai",
+        "text": "AI",
+        "field": "description",
+        "start": 3,
+        "end": 5,
+        "ruleId": "ai:ai",
+        "confidence": "medium"
+      }
+    ],
+    "tagMethod": "phrase_match_v1",
+    "origins": [
+      {
+        "queryId": "adv-01",
+        "queryType": "advertiser",
+        "query": "HubSpot",
+        "page": 1,
+        "position": 9
+      }
+    ],
+    "snapshotChange": "still_observed",
+    "firstObservedAt": "2026-12-01T01:45:05.538Z",
+    "cardFingerprint": "9c27a36e871383ef2491",
+    "contentFingerprint": null,
+    "fieldCompleteness": {
+      "text": true,
+      "cta": false,
+      "landingPage": false,
+      "payer": false,
+      "dates": false,
+      "detail": false
+    }
+  },
+  {
+    "recordType": "ad",
+    "provider": "harvestapi",
+    "adId": "1646073133",
+    "identity": "provider_ad_id",
+    "adLibraryUrl": "https://www.linkedin.com/ad-library/detail/1646073133",
+    "advertiserNameObserved": "Salesforce Ben",
+    "advertiserUrlObserved": null,
+    "advertiserIdentityVerified": false,
+    "advertiserMatchesQuery": true,
+    "payerNameObserved": null,
+    "countryFilter": [
+      "US"
+    ],
+    "dateFilter": {
+      "dateOption": "custom-date-range",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30"
+    },
+    "collectedAt": "2026-12-01T01:45:49.297Z",
+    "textObserved": "2027 will put more pressure on ServiceNow leaders to deliver AI, automation, and measurable value.\nOur eBook breaks dow…",
+    "headlineObserved": "Download Now",
+    "descriptionObserved": "2027 will put more pressure on ServiceNow leaders to deliver AI, automation, and measurable value.\nOur eBook breaks dow…",
+    "ctaObserved": null,
+    "creativeFormatObserved": "SPONSORED_STATUS_UPDATE",
+    "landingPageUrlObserved": null,
+    "ranFromObserved": null,
+    "ranToObserved": null,
+    "variantsObserved": null,
+    "detailState": "card_only",
+    "detailError": null,
+    "messageTags": [
+      "download",
+      "ai"
+    ],
+    "tagEvidence": [
+      {
+        "tag": "download",
+        "text": "Download",
+        "field": "headline",
+        "start": 0,
+        "end": 8,
+        "ruleId": "download:download",
+        "confidence": "medium"
+      },
+      {
+        "tag": "ai",
+        "text": "AI",
+        "field": "description",
+        "start": 61,
+        "end": 63,
+        "ruleId": "ai:ai",
+        "confidence": "medium"
+      }
+    ],
+    "tagMethod": "phrase_match_v1",
+    "origins": [
+      {
+        "queryId": "adv-02",
+        "queryType": "advertiser",
+        "query": "Salesforce",
+        "page": 1,
+        "position": 9
+      }
+    ],
+    "snapshotChange": "still_observed",
+    "firstObservedAt": "2026-12-01T01:45:07.092Z",
+    "cardFingerprint": "72495677b2462f2c4946",
+    "contentFingerprint": null,
+    "fieldCompleteness": {
+      "text": true,
+      "cta": false,
+      "landingPage": false,
+      "payer": false,
+      "dates": false,
+      "detail": false
+    }
+  },
+  {
+    "recordType": "ad",
+    "provider": "harvestapi",
+    "adId": "1634880153",
+    "identity": "provider_ad_id",
+    "adLibraryUrl": "https://www.linkedin.com/ad-library/detail/1634880153",
+    "advertiserNameObserved": null,
+    "advertiserUrlObserved": null,
+    "advertiserIdentityVerified": false,
+    "advertiserMatchesQuery": null,
+    "payerNameObserved": null,
+    "countryFilter": [
+      "US"
+    ],
+    "dateFilter": {
+      "dateOption": "custom-date-range",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30"
+    },
+    "collectedAt": "2026-12-01T01:45:47.220Z",
+    "textObserved": "Today, you can access HubSpot from inside ChatGPT! The way people work is changing, and the tools they rely on need to …",
+    "headlineObserved": null,
+    "descriptionObserved": "Today, you can access HubSpot from inside ChatGPT! The way people work is changing, and the tools they rely on need to …",
+    "ctaObserved": null,
+    "creativeFormatObserved": "SPONSORED_VIDEO",
+    "landingPageUrlObserved": null,
+    "ranFromObserved": null,
+    "ranToObserved": null,
+    "variantsObserved": null,
+    "detailState": "card_only",
+    "detailError": null,
+    "messageTags": [],
+    "tagEvidence": [],
+    "tagMethod": "phrase_match_v1",
+    "origins": [
+      {
+        "queryId": "adv-01",
+        "queryType": "advertiser",
+        "query": "HubSpot",
+        "page": 1,
+        "position": 10
+      }
+    ],
+    "snapshotChange": "still_observed",
+    "firstObservedAt": "2026-12-01T01:45:05.538Z",
+    "cardFingerprint": "66476fd2adfdcca7f8fe",
+    "contentFingerprint": null,
+    "fieldCompleteness": {
+      "text": true,
+      "cta": false,
+      "landingPage": false,
+      "payer": false,
+      "dates": false,
+      "detail": false
+    }
+  },
+  {
+    "recordType": "ad",
+    "provider": "harvestapi",
+    "adId": "1646160583",
+    "identity": "provider_ad_id",
+    "adLibraryUrl": "https://www.linkedin.com/ad-library/detail/1646160583",
+    "advertiserNameObserved": "Salesforce Ben",
+    "advertiserUrlObserved": null,
+    "advertiserIdentityVerified": false,
+    "advertiserMatchesQuery": true,
+    "payerNameObserved": null,
+    "countryFilter": [
+      "US"
+    ],
+    "dateFilter": {
+      "dateOption": "custom-date-range",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30"
+    },
+    "collectedAt": "2026-12-01T01:45:49.297Z",
+    "textObserved": "2027 will put more pressure on ServiceNow leaders to deliver AI, automation, and measurable value.\nOur eBook breaks dow…",
+    "headlineObserved": "Download Now",
+    "descriptionObserved": "2027 will put more pressure on ServiceNow leaders to deliver AI, automation, and measurable value.\nOur eBook breaks dow…",
+    "ctaObserved": null,
+    "creativeFormatObserved": "SPONSORED_STATUS_UPDATE",
+    "landingPageUrlObserved": null,
+    "ranFromObserved": null,
+    "ranToObserved": null,
+    "variantsObserved": null,
+    "detailState": "card_only",
+    "detailError": null,
+    "messageTags": [
+      "download",
+      "ai"
+    ],
+    "tagEvidence": [
+      {
+        "tag": "download",
+        "text": "Download",
+        "field": "headline",
+        "start": 0,
+        "end": 8,
+        "ruleId": "download:download",
+        "confidence": "medium"
+      },
+      {
+        "tag": "ai",
+        "text": "AI",
+        "field": "description",
+        "start": 61,
+        "end": 63,
+        "ruleId": "ai:ai",
+        "confidence": "medium"
+      }
+    ],
+    "tagMethod": "phrase_match_v1",
+    "origins": [
+      {
+        "queryId": "adv-02",
+        "queryType": "advertiser",
+        "query": "Salesforce",
+        "page": 1,
+        "position": 10
+      }
+    ],
+    "snapshotChange": "still_observed",
+    "firstObservedAt": "2026-12-01T01:45:07.092Z",
+    "cardFingerprint": "72495677b2462f2c4946",
+    "contentFingerprint": null,
+    "fieldCompleteness": {
+      "text": true,
+      "cta": false,
+      "landingPage": false,
+      "payer": false,
+      "dates": false,
+      "detail": false
+    }
+  }
+]
